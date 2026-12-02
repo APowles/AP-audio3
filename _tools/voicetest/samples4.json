@@ -1,0 +1,27 @@
+[
+ {
+  "label": "A: Parlez zen",
+  "plain": "Parlez-en à votre professeur.",
+  "respelled": "Parlez zen à votre professeur."
+ },
+ {
+  "label": "B: Parle zen",
+  "plain": "Parlez-en à votre professeur.",
+  "respelled": "Parle zen à votre professeur."
+ },
+ {
+  "label": "C: Parlez-z-en",
+  "plain": "Parlez-en à votre professeur.",
+  "respelled": "Parlez-zan à votre professeur."
+ },
+ {
+  "label": "D: Parlez-zen (as was)",
+  "plain": "Parlez-en à votre professeur.",
+  "respelled": "Parlez-zen à votre professeur."
+ },
+ {
+  "label": "E: Prenez-en",
+  "plain": "Prenez-en deux.",
+  "respelled": "Prenez zen deux."
+ }
+]
