@@ -1,0 +1,122 @@
+[
+ {
+  "label": "INF",
+  "plain": "Après « il faut », on met INF.",
+  "respelled": "Après « il faut », on met hinf."
+ },
+ {
+  "label": "ADJ",
+  "plain": "Le mot ADJ s’accorde avec le nom.",
+  "respelled": "Le mot adje s’accorde avec le nom."
+ },
+ {
+  "label": "SUBJ",
+  "plain": "Après « bien que », on emploie SUBJ.",
+  "respelled": "Après « bien que », on emploie seubdje."
+ },
+ {
+  "label": "NOUN",
+  "plain": "On met l’article devant NOUN.",
+  "respelled": "On met l’article devant naoune."
+ },
+ {
+  "label": "NOUNS",
+  "plain": "Les mots NOUNS sont au pluriel.",
+  "respelled": "Les mots naounz sont au pluriel."
+ },
+ {
+  "label": "TIME",
+  "plain": "Il est arrivé TIME.",
+  "respelled": "Il est arrivé taïme."
+ },
+ {
+  "label": "X",
+  "plain": "Avant X, on met « de ».",
+  "respelled": "Avant ixe, on met « de »."
+ },
+ {
+  "label": "Y",
+  "plain": "Le mot Y remplace le complément.",
+  "respelled": "Le mot i grec remplace le complément."
+ },
+ {
+  "label": "IMP",
+  "plain": "Pour un ordre, on utilise IMP.",
+  "respelled": "Pour un ordre, on utilise hymp."
+ },
+ {
+  "label": "INDIC",
+  "plain": "Après « penser que », on emploie INDIC.",
+  "respelled": "Après « penser que », on emploie inndic."
+ },
+ {
+  "label": "PDO",
+  "plain": "Le PDO se place avant le verbe.",
+  "respelled": "Le pédéo se place avant le verbe."
+ },
+ {
+  "label": "COND",
+  "plain": "Après « si » + imparfait, on met COND.",
+  "respelled": "Après « si » + imparfait, on met conde."
+ },
+ {
+  "label": "FUT",
+  "plain": "Après « quand », on emploie FUT.",
+  "respelled": "Après « quand », on emploie fioutch."
+ },
+ {
+  "label": "PERF",
+  "plain": "On forme PERF avec avoir ou être.",
+  "respelled": "On forme perf avec avoir ou être."
+ },
+ {
+  "label": "PLUP",
+  "plain": "Le PLUP exprime une action antérieure.",
+  "respelled": "Le plupe exprime une action antérieure."
+ },
+ {
+  "label": "PRES",
+  "plain": "Le verbe est au PRES.",
+  "respelled": "Le verbe est au prèze."
+ },
+ {
+  "label": "PREP",
+  "plain": "Après PREP, on met INF.",
+  "respelled": "Après prep, on met hinf."
+ },
+ {
+  "label": "PP",
+  "plain": "Le PP s’accorde avec le sujet.",
+  "respelled": "Le pi pi s’accorde avec le sujet."
+ },
+ {
+  "label": "COS",
+  "plain": "Le COS se place après le COD.",
+  "respelled": "Le cosse se place après le COD."
+ },
+ {
+  "label": "STAV",
+  "plain": "On vérifie STAV avant d’écrire.",
+  "respelled": "On vérifie stav avant d’écrire."
+ },
+ {
+  "label": "PJRP",
+  "plain": "Quand PJRP, on emploie l’indicatif.",
+  "respelled": "Quand peuh djerp, on emploie l’indicatif."
+ },
+ {
+  "label": "ANPQ",
+  "plain": "Après ANPQ, on met le subjonctif.",
+  "respelled": "Après anne peuh kweuh, on met le subjonctif."
+ },
+ {
+  "label": "VERBE",
+  "plain": "Il faut conjuguer VERBE.",
+  "respelled": "Il faut conjuguer verbe."
+ },
+ {
+  "label": "VERBANT",
+  "plain": "Un participe présent : VERBANT.",
+  "respelled": "Un participe présent : verbant."
+ }
+]
