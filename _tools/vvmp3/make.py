@@ -16,6 +16,7 @@ OUT = os.path.join(ROOT, 'vvaudio')
 MAN = os.path.join(ROOT, '_tools', 'vvmp3', 'manifest.json')
 VOICES = {
     'fr': ['fr-FR-RemyMultilingualNeural', 'fr-FR-HenriNeural'],
+    'en': ['en-GB-RyanNeural', 'en-GB-ThomasNeural'],   # a British man for the English prompts (Andrew, 2 Dec 2026)
 }
 HAS_WORD = re.compile(r'[A-Za-zÀ-ÿ0-9]')
 
@@ -33,7 +34,9 @@ HELD = re.compile(r'week-?ends?', re.I)
 WEEKEND = 'week-end'   # Andrew chose row A (as written), 2 Dec 2026; applied only to the voice's text
 
 
-def spoken(text):
+def spoken(text, lang='fr'):
+    if lang != 'fr':
+        return text
     return HELD.sub(lambda m: WEEKEND + ('s' if m.group(0).lower().endswith('s') else ''), text) if WEEKEND else text
 
 
@@ -49,7 +52,7 @@ async def one(cid, clip, sem, stats):
             for attempt in range(4):
                 try:
                     raw = dest + '.raw'
-                    await edge_tts.Communicate(spoken(VT.get(cid, clip['text'])), voice).save(raw)
+                    await edge_tts.Communicate(spoken(VT.get(cid, clip['text']), clip['lang']), voice).save(raw)
                     if os.path.getsize(raw) < 1500:
                         raise RuntimeError('clip too small')
                     tmp = dest + '.part'
