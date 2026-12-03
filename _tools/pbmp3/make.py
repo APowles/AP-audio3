@@ -16,7 +16,9 @@ OUT = os.path.join(ROOT, 'pbaudio')
 MAN = os.path.join(ROOT, '_tools', 'pbmp3', 'manifest.json')
 VOICES = {
     'fr': ['fr-FR-RemyMultilingualNeural', 'fr-FR-HenriNeural'],
-    'en': ['en-GB-RyanNeural', 'en-GB-ThomasNeural'],   # a British man for the English prompts (Andrew, 2 Dec 2026)
+    'en': ['en-GB-RyanNeural', 'en-GB-ThomasNeural'],
+    'it': ['it-IT-GiuseppeMultilingualNeural', 'it-IT-DiegoNeural'],   # 3 Dec 2026: Italian and Spanish phrases (AP All Languages twin)
+    'es': ['es-ES-AlvaroNeural'],   # a British man for the English prompts (Andrew, 2 Dec 2026)
 }
 HAS_WORD = re.compile(r'[A-Za-zÀ-ÿ0-9]')
 
@@ -44,11 +46,15 @@ def squeeze(src, dest):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-ac', '1', '-ar', '24000', '-b:a', '32k', '-f', 'mp3', dest], check=True)
 
 
+def short_it(v):   # one to three Italian words: Giuseppe (multilingual) can guess the wrong language, so Diego (Italian only) says them
+    return v['lang'] == 'it' and len(v['text'].split()) <= 3
+
+
 async def one(cid, clip, sem, stats):
     dest = os.path.join(OUT, cid + '.mp3')
     async with sem:
         last = None
-        for voice in VOICES[clip['lang']]:
+        for voice in (['it-IT-DiegoNeural'] if short_it(clip) else VOICES[clip['lang']]):
             for attempt in range(4):
                 try:
                     raw = dest + '.raw'
