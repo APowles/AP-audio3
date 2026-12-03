@@ -1,0 +1,37 @@
+[
+ {
+  "label": "A: full sentence, as now",
+  "plain": "Avoir sa propre chambre est très important, surtout à l'adolescence, car cela permet d'avoir un espace personnel où se retrouver.",
+  "respelled": "Avoir sa propre chambre est très important, surtout à l'adolescence, car cela permet d'avoir un espace personnel où se retrouver."
+ },
+ {
+  "label": "B: très important alone",
+  "plain": "C'est très important.",
+  "respelled": "C'est trèz important."
+ },
+ {
+  "label": "C: très intéressant",
+  "plain": "C'est très intéressant.",
+  "respelled": "C'est trèz intéressant."
+ },
+ {
+  "label": "D: très utile",
+  "plain": "Mon frère est très utile.",
+  "respelled": "Mon frère est trèz utile."
+ },
+ {
+  "label": "E: très difficile (control, no liaison)",
+  "plain": "C'est très difficile.",
+  "respelled": "C'est très difficile."
+ },
+ {
+  "label": "F: les amis",
+  "plain": "J'aime mes amis. Les amis sont importants.",
+  "respelled": "J'aime mes amis. Lès-z-amis sont importants."
+ },
+ {
+  "label": "G: full sentence respelled",
+  "plain": "Avoir sa propre chambre est très important, surtout à l'adolescence, car cela permet d'avoir un espace personnel où se retrouver.",
+  "respelled": "Avoir sa propre chambre est trèz important, surtout à l'adolescence, car cela permet d'avoir un espace personnel où se retrouver."
+ }
+]
