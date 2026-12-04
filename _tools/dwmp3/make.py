@@ -18,6 +18,7 @@ VOICES = {
     'fr': ['fr-FR-RemyMultilingualNeural', 'fr-FR-HenriNeural'],
     'it': ['it-IT-GiuseppeMultilingualNeural', 'it-IT-DiegoNeural'],
     'es': ['es-ES-AlvaroNeural'],
+    'en': ['en-GB-RyanNeural', 'en-GB-ThomasNeural'],   # a British man for the English phrases (Andrew, 2 Dec 2026)
 }
 HAS_WORD = re.compile(r'[A-Za-zÀ-ÿ0-9]')
 
